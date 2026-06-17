@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HumanizeAI - Professional Text De-Robotizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Humanize<span>AI</span></h1>
+            <p>Transform robotic AI content into natural, SEO-friendly human text.</p>
+        </header>
+
+        <div class="control-panel">
+            <div class="tone-selector">
+                <label for="tone">Select Tone:</label>
+                <select id="tone">
+                    <option value="Professional">Professional (Best for Work/SEO)</option>
+                    <option value="Casual">Casual (Best for Blogs/Social Media)</option>
+                    <option value="Academic">Academic (Best for Essays/Reports)</option>
+                    <option value="Creative">Creative (Best for Storytelling)</option>
+                </select>
+            </div>
+            <button id="clear-btn" class="secondary-btn">🗑️ Clear All</button>
+        </div>
+
+        <div class="app-layout">
+            <div class="text-box-container">
+                <textarea id="ai-text" placeholder="Paste your AI-generated text here..."></textarea>
+                <div class="stats-bar">
+                    <span id="word-count">Words: 0 / 1000 Max</span>
+                    <span id="char-count">Chars: 0</span>
+                </div>
+            </div>
+
+            <div class="action-section">
+                <button id="humanize-btn" class="primary-btn">Humanize Text ✨</button>
+            </div>
+
+            <div class="text-box-container">
+                <textarea id="human-text" placeholder="Your highly natural, humanized text will appear here..." readonly></textarea>
+                
+                <div class="score-container" id="score-container" style="display: none;">
+                    <div class="score-text">Human Score: <span id="score-value">0%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+                </div>
+
+                <div class="output-actions">
+                    <button id="copy-btn" class="action-btn">📋 Copy</button>
+                    <button id="download-btn" class="action-btn">💾 Download .txt</button>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            Developed with ❤️ by <span>Nisal S. Jayasekara</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
